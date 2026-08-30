@@ -1,0 +1,30 @@
+
+/* ojs-plugin-suite: scrollProgress */
+#otkScrollProgress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    z-index: 9999;
+    background: transparent;
+    pointer-events: none;
+}
+#otkScrollProgress .otk-sp-bar {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: #1a6faf;
+}
+#otkScrollProgress .otk-sp-pct {
+    position: absolute;
+    right: 4px;
+    top: 6px;
+    font-size: 11px;
+    color: #666;
+    background: rgba(255,255,255,.85);
+    padding: 0 4px;
+    border-radius: 3px;
+    display: none;
+}
+#otkScrollProgress.otk-sp-show-pct .otk-sp-pct { display: inline-block; }
